@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <!-- Back Button at the top -->
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Back" />
+
+    <!-- EditText for entering payment amount, placed below the Back button -->
+    <EditText
+        android:id="@+id/enterAmtET"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Amount"
+        android:inputType="numberDecimal"
+        android:layout_below="@id/btnBack"
+        android:layout_marginTop="16dp" />
+
+    <!-- "Pay Now" button placed below the amount entry -->
+    <Button
+        android:id="@+id/payNowBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Pay Now"
+        android:layout_below="@id/enterAmtET"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp" />
+
+    <!-- TextView to display payment status, below the Pay Now button -->
+    <TextView
+        android:id="@+id/paymentStatusTV"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Payment Status"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:layout_below="@id/payNowBtn"
+        android:layout_marginTop="16dp" />
+
+</RelativeLayout>

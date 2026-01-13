@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CSCI_3130_Iteration1</string>
+
+    <string name="EMPTY_EMAIL_ADDRESS">Empty email address</string>
+    <string name="EMPTY_USER_NAME">Empty user name</string>
+    <string name="EMPTY_PHONE_NUMBER">Empty phone number</string>
+    <string name="INVALID_PHONE_NUMBER">Invalid phone number</string>
+    <string name="INVALID_EMAIL_ADDRESS">Invalid email address</string>
+    <string name="INVALID_DAL_EMAIL">Invalid DAL email address</string>
+    <string name="INVALID_PASSWORD">Invalid password</string>
+    <string name="INVALID_ROLE">Invalid user role</string>
+    <string name="INVALID_USER_NAME">Invalid user name</string>
+    <string name="FIREBASE_DB_URL">[ENTER YOUR FIREBASE DATABASE URL HERE]</string>
+    <string name="account_registration">Account Registration</string>
+    <string name="email">Email</string>
+    <string name="phone">Phone Number</string>
+    <string name="userName">User Name</string>
+    <string name="password">Password</string>
+    <string name="register">Register</string>
+    <string name="login">Login</string>
+    <string name="retrieve_credentials">Retrieve Credentials</string>
+    <string name="reset_password">Reset Password</string>
+    <string name="enter_registered_email">Enter your registered email</string>
+    <string name="send_reset_link">Send Reset Link</string>
+    <string name="back_to_login">Back to Login</string>
+    <string name="empty_email">Please enter the email address you used to register</string>
+    <string name="invalid_email">Invalid email address</string>
+
+    <string name="register_successful">Registration Successful!</string>
+    <string name="password_requirement">Password must be at least 8 characters and contain uppercase, lowercase, and digits.</string>
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="map_icon_desc">Map icon</string>
+
+    <string-array name="roles">
+        <item>Select your role</item>
+        <item>Employer</item>
+        <item>Employee</item>
+    </string-array>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string name="jobs_ref">JobPosts</string>
+
+    <!-- Job Types -->
+    <string name="job_type_full_time">Full-time</string>
+    <string name="job_type_part_time">Part-time</string>
+    <string name="job_type_contract">Contract</string>
+
+    <!-- Job Titles -->
+    <string name="software_engineer">Software Engineer</string>
+    <string name="data_analyst">Data Analyst</string>
+    <string name="ux_ui_designer">UX/UI Designer</string>
+    <string name="senior_developer">Senior Developer</string>
+
+    <!-- Job Descriptions -->
+    <string name="software_engineer_desc">Develop and maintain software applications</string>
+    <string name="data_analyst_desc">Analyze and interpret complex datasets</string>
+    <string name="ux_ui_designer_desc">Design intuitive and user-friendly interfaces</string>
+    <string name="senior_developer_desc">Lead development teams and review code</string>
+
+    <!-- Salaries -->
+    <string name="salary_70">70</string>
+    <string name="salary_50">50</string>
+    <string name="salary_90">90</string>
+    <string name="salary_80">80</string>
+
+    <!-- Locations -->
+    <string name="location_vancouver">Vancouver</string>
+    <string name="location_toronto">Toronto</string>
+    <string name="location_halifax">Halifax</string>
+    <string name="location_dalhousie">Dalhousie University</string>
+
+    <!-- Job Requirements -->
+    <string name="software_engineer_req">Experience with Java and React required</string>
+    <string name="data_analyst_req">Proficiency in SQL and Python preferred</string>
+    <string name="ux_ui_designer_req">Experience with Figma and Adobe XD required</string>
+    <string name="senior_developer_req">Experience with cloud-based architecture preferred</string>
+
+    <!-- Contacts -->
+    <string name="john_doe">John Doe</string>
+    <string name="john_doe_email">john.doe@example.com</string>
+    <string name="jane_smith">Jane Smith</string>
+    <string name="jane_smith_email">jane.smith@example.com</string>
+    <string name="alice_brown">Alice Brown</string>
+    <string name="alice_brown_email">alice.brown@example.com</string>
+    <string name="michael_johnson">Michael Johnson</string>
+    <string name="michael_johnson_email">michael.johnson@example.com</string>
+
+    <!-- Job IDs -->
+    <string name="job1_id">job1</string>
+    <string name="job2_id">job2</string>
+    <string name="job3_id">job3</string>
+    <string name="job4_id">job4</string>
+    <string name="job5_id">job5</string>
+    <string name="job6_id">job6</string>
+
+    <!-- Apply Method -->
+    <string name="apply_method">Apply on company website</string>
+    <string name="db_url">https://csci-3130-iteration1-default-rtdb.firebaseio.com/</string>
+</resources>

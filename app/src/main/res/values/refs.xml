@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="job_types">
+        <item>All</item>
+        <item>Co-op</item>
+        <item>Full-time</item>
+        <item>Part-time</item>
+        <item>Seasonal</item>
+        <item>Contract</item>
+        <item>Freelance</item>
+    </string-array>
+</resources>

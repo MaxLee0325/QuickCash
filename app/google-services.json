@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "338715938375",
+    "firebase_url": "https://csci-3130-iteration1-default-rtdb.firebaseio.com",
+    "project_id": "csci-3130-iteration1",
+    "storage_bucket": "csci-3130-iteration1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:338715938375:android:0d5deaaa1abb63eca22b62",
+        "android_client_info": {
+          "package_name": "com.example.csci_3130_iteration1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0jeybNaDwwFx6-Qk-6UzHdn1W3Vj706E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

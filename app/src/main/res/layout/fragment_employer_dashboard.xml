@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    tools:context=".ui.fragments.EmployerDashboard">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <Button
+            android:id="@+id/jumpToJobPosting"
+            android:layout_width="205dp"
+            android:layout_height="69dp"
+            android:text="Post a New Job" />
+        <Button
+            android:id="@+id/jumpToApplications"
+            android:layout_width="205dp"
+            android:layout_height="69dp"
+            android:text="View Received Applications" />
+        <Button
+            android:id="@+id/jumpToMyJobPosts"
+            android:layout_width="205dp"
+            android:layout_height="69dp"
+            android:text="View My Job Posts" />
+        <Button
+            android:id="@+id/jumpToMyOffers"
+            android:layout_width="205dp"
+            android:layout_height="69dp"
+            android:text="View Offers" />
+        <Button
+            android:id="@+id/jumpToMyProfile"
+            android:layout_width="205dp"
+            android:layout_height="69dp"
+            android:text="Check My Profile" />
+    </LinearLayout>
+
+</FrameLayout>
